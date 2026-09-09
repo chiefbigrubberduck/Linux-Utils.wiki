@@ -25,9 +25,9 @@ You can combine options, appending --sudo after a chosen directory, or just used
 ## Installation
 Note:   These commands are run from the terminal.
 
-- Download: `wget https://github.com/chiefbigrubberduck/Linux-Utils/pathadder`
+- Download: `wget https://github.com/chiefbigrubberduck/Linux-Utils/raw/main/pathadder`
 - Make executable: `sudo chmod +x pathadder`
-- Optional: Add to path (ironically, with pathadder ;-)) `sudo ./pathadder pathadder --bin`                                                              
+- Optional: Add to path (ironically, with pathadder ;-)) `sudo ./pathadder pathadder --bin`                                                                                                                         
 This will add pathadder to /usr/bin, use another option at the end, to change location. Use usage above.
 
 ## Use
