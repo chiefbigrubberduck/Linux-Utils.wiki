@@ -1,11 +1,13 @@
-# Folder Hardener
-A simple script that writes to fstab and tells your chosen folder not to let any binaries execute, increasing the safety of your device and resistance to malware.
+A simple script that writes to fstab and tells your chosen folder not to let any binaries execute, increasing the safety of a folder.
+
 
 ## Installation
-1. Download the script from the releases page
-2. cd into the directory you downloaded it to
-3. Run `chmod +x HARDENER.sh`
-4. Then you can execute by running `sudo ./HARDENER.sh`
+- Download: `wget https://github.com/chiefbigrubberduck/Linux-Utils/raw/main/hardener
+- Make executable: `chmod +x hardener`
+- Execute `sudo ./hardener`
+
+### Usage
+No special use cases, just run the script.
 
 ## Removal
 To undo the lock put on the chosen directory, you must edit the fstab file, and then unmount the protected folder. This can be done by running:
